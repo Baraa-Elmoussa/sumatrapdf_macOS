@@ -167,6 +167,15 @@ void AppShellOpenDocsReady();
 void AppShellHandleMagnify();
 TempStr AppShellCaptureWindowTemp(MainWindow* win, Str path, Str mode);
 void AppShellMakeKeyWindow(MainWindow* win);
+void AppShellHandleFullScreen();
+enum class FullScreenTest {
+    State,
+    Toggle,
+    ShowTitleBar,
+    HideTitleBar
+};
+void AppShellTestFullScreen(MainWindow* win, FullScreenTest op);
+TempStr AppShellFullScreenStateTemp(MainWindow* win);
 #endif
 // presentation mode's auto-hidden cursor (orig hides it with SetCursor(null))
 void AppShellShowCursor(MainWindow* win, bool show);
